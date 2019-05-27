@@ -21,8 +21,8 @@ $autoloader->addDirectory('./vendor/Cappuccino/src', 'Cappuccino\\');
 #### Preload directory
 ```php
 // Normal
-$autoloader->addDirectory('./vendor/Cappuccino/src/Util');
+$autoloader->loadDirectory('./vendor/Cappuccino/src/Util');
 
 // Recursive
-$autoloader->addDirectory('./vendor/Cappuccino/src/Router', true);
+$autoloader->loadDirectory('./vendor/Cappuccino/src/Router', true);
 ```
